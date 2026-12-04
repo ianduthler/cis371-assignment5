@@ -71,6 +71,7 @@
 }
 
 .stream {
+    pointer-events: none;
     position: absolute;
     transform: rotate(90deg);
     height: 80px;
@@ -98,6 +99,7 @@
 }
 
 .flake {
+    pointer-events: none;
     position: absolute;
     margin-top: -55px;
     margin-left: 125px;
